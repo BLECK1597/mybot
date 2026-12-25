@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "2.4.0",
+  "versionCode": 9,
+  "versionName": "2.4.2",
   "obrigatoria": true,
   "apkUrl": "https://github.com/BLECK1597/mybot/releases/download/v1.0.2/app-debug.apk",
   "mensagem": "Nova versão disponível.",
-  "sha256": "71c67dead30d5d987607b298954b089d6231a37464a73309ed4824b8c6fb6baf"
+  "sha256": "7527332ab6be34c44ad32a392de287aaac44e89ffd8186c0a5f7b97c02f3b359"
 }
